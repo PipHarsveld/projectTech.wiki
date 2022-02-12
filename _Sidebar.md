@@ -1,27 +1,27 @@
 ## Concept
 * [Ideas & Concepts](https://github.com/PipHarsveld/projectTech/wiki/Concept)
 * [Job Stories](https://github.com/PipHarsveld/projectTech/wiki/job-stories)
-* [https://github.com/PipHarsveld/projectTech/wiki/requirements](Requirements)
-* [https://github.com/PipHarsveld/projectTech/wiki/interface](Interface)
-* [https://github.com/PipHarsveld/projectTech/wiki/design](Design & Styling)
+* [Requirements](https://github.com/PipHarsveld/projectTech/wiki/requirements)
+* [Interface](https://github.com/PipHarsveld/projectTech/wiki/interface)
+* [Design & Styling](https://github.com/PipHarsveld/projectTech/wiki/design)
 
 ## Configuration
-* [https://github.com/PipHarsveld/projectTech/wiki/version-control](Version Control)
-* [https://github.com/PipHarsveld/projectTech/wiki/text-editor](Text editor)
-* [https://github.com/PipHarsveld/projectTech/wiki/command-line](Command Line)
-* [https://github.com/PipHarsveld/projectTech/wiki/coding-standards](Coding Standards)
-* [https://github.com/PipHarsveld/projectTech/wiki/linters](Linters)
-* [https://github.com/PipHarsveld/projectTech/wiki/deployment](Deployment)
+* [Version Control](https://github.com/PipHarsveld/projectTech/wiki/version-control)
+* [Text editor](https://github.com/PipHarsveld/projectTech/wiki/text-editor)
+* [Command Line](https://github.com/PipHarsveld/projectTech/wiki/command-line)
+* [Coding Standards](https://github.com/PipHarsveld/projectTech/wiki/coding-standards)
+* [Linters](https://github.com/PipHarsveld/projectTech/wiki/linters)
+* [Deployment](https://github.com/PipHarsveld/projectTech/wiki/deployment)
 
 ## Server-side
-* [https://github.com/PipHarsveld/projectTech/wiki/templating-engine](Templating Engine)
-* [https://github.com/PipHarsveld/projectTech/wiki/database-structure](Database Structure)
+* [Templating Engine](https://github.com/PipHarsveld/projectTech/wiki/templating-engine)
+* [Database Structure](https://github.com/PipHarsveld/projectTech/wiki/database-structure)
 
 ## Client-side
-* [https://github.com/PipHarsveld/projectTech/wiki/javaScript-concepts](JavaScript Concepts)
-* [https://github.com/PipHarsveld/projectTech/wiki/component](Component)
+* [JavaScript Concepts](https://github.com/PipHarsveld/projectTech/wiki/javaScript-concepts)
+* [Component](https://github.com/PipHarsveld/projectTech/wiki/component)
 
 ## Meta
-* [https://github.com/PipHarsveld/projectTech/wiki/feedback](Feedback)
-* [https://github.com/PipHarsveld/projectTech/wiki/progress](Progress)
-* [https://github.com/PipHarsveld/projectTech/wiki/resources](Resources)
+* [Feedback](https://github.com/PipHarsveld/projectTech/wiki/feedback)
+* [Progress](https://github.com/PipHarsveld/projectTech/wiki/progress)
+* [Resources](https://github.com/PipHarsveld/projectTech/wiki/resources)
