@@ -1,0 +1,1 @@
+Hier komt info over mijn text editor
