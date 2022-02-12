@@ -1,6 +1,6 @@
 ## Concept
-* [https://github.com/PipHarsveld/projectTech/wiki/Concept](Ideas & Concept)
-* [https://github.com/PipHarsveld/projectTech/wiki/job-stories](Job Stories)
+* [Ideas & Concepts](https://github.com/PipHarsveld/projectTech/wiki/Concept)
+* [Job Stories](https://github.com/PipHarsveld/projectTech/wiki/job-stories)
 * [https://github.com/PipHarsveld/projectTech/wiki/requirements](Requirements)
 * [https://github.com/PipHarsveld/projectTech/wiki/interface](Interface)
 * [https://github.com/PipHarsveld/projectTech/wiki/design](Design & Styling)
