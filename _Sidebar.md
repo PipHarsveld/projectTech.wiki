@@ -1,27 +1,27 @@
 ## Concept
-[Ideas & Concept](https://github.com/PipHarsveld/projectTech/wiki/Concept)
-Job Stories
-Requirements
-Interface
-Design & Styling
+* [Ideas & Concept](https://github.com/PipHarsveld/projectTech/wiki/Concept)
+* Job Stories
+* Requirements
+* Interface
+* Design & Styling
 
 ## Configuration
-Version Control
-Text Editor
-Command Line
-Coding standards
-Linters
-Deployment
+* Version Control
+* Text Editor
+* Command Line
+* Coding standards
+* Linters
+* Deployment
 
 ## Server-side
-Templating engine
-Database structure
+* Templating engine
+* Database structure
 
 ## Client-side
-JavaScript concepts
-Component
+* JavaScript concepts
+* Component
 
 ## Meta
-Feedback
-Progress
-Resources
+* Feedback
+* Progress
+* Resources
