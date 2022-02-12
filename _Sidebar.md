@@ -1,5 +1,5 @@
 ## Concept
-Ideas & Concept
+[Ideas & Concept](https://github.com/PipHarsveld/projectTech/wiki/Concept)
 Job Stories
 Requirements
 Interface
