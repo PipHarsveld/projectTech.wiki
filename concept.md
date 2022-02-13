@@ -4,3 +4,5 @@ Mijn concept is een app waarbij gebruikers kunnen matchen met restaurantjes in d
 ## Doelgroep
 In principe is de doelgroep voor dit concept heel breed, alle mensen die het leuk vinden om wel eens een keertje uit eten te gaan, kunnen deze app gebruiken. Ik ga mij vooral richten op 20-40 jarigen die graag (voor hun) nieuwe restaurantjes uit proberen. Qua restaurants kan elk bedrijf zich aanmelden om zo nieuwe klanten binnen te halen.
 
+### Onderzoek naar doelgroep
+Ik vond het erg lastig om informatie over mijn doelgroep te zoeken op het internet, dus in plaats daarvan heb ik aan een paar mensen in mijn omgeving gevraagd wat zij belangrijk zouden vinden bij het uitzoeken van een restaurant. Dingen die genoemd werden waren onder andere: de beschikbaarheid van het restaurant, (een deel) van de menukaart, de categorie van het restaurant (wereldkeuken, franse bistro, etc), prijsindicatie, afstand en locatie van het restaurant en bereikbaarheid met het openbaarvervoer/auto. Deze kenmerken ga ik zeker verder meenemen in het concept.
