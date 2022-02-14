@@ -1,8 +1,12 @@
 ## Requirements List
-* Inlogfunctie 
-* Aanmeldfunctie
-* Filter functionaliteit
-* Cardswiping functionaliteit
-* Functionaliteit om restaurants te liken
-* Favorieten pagina
-* Functionaliteit om contact op te nemen met het restaurant/chatfunctionaliteit
+* De gebruiker moet een account kunnen aanmaken (_Aanmeldfunctie_)
+* De gebruiker moet gegevens in kunnen vullen en zijn profiel kunnen opstellen (_Functionaliteit om profiel aan te maken/wijzigen_)
+* De gebruiker moet kunnen inloggen met zijn bestaande account (_Inlogfunctie_)
+* De gebruiker moet filters in kunnen stellen om alleen voor hem interessante resultaten/restaurantjes te krijgen (_Filter functionaliteit_)
+* De gebruiker moet restaurants naar links of naar rechts kunnen swipen om ze te verwijderen/te liken (_Cardswiping functionaliteit_)
+* De gebruiker moet de favorieten/opgeslagen resultaten terug kunnen vinden (_Favorieten pagina_)
+* De gebruiker moet contact op kunnen nemen met het restaurant om eventuele vragen te stellen (_Chatfunctionaliteit_)
+* De gebruiker moet een tafel kunnen reserveren bij een restaurant (_Functionaliteit om te reserveren_)
+
+## Gekozen requirements/functionaliteit
+Ik wil de 5e en 6e requirements gaan uitwerken tot een functionaliteit. Hierbij kunnen de gebruikers dus de restaurants naar links of naar rechts swipen, waardoor ze de restaurants dus verwijderen of liken. De gelikte restaurants worden vervolgens opgeslagen in de database en kan de gebruiker terugvinden op zijn favorietenpagina.
