@@ -6,6 +6,7 @@
 * [Design & Styling](https://github.com/PipHarsveld/projectTech/wiki/design)
 
 ## Configuration
+* [Onderzoek ReadMe & Open Source](https://github.com/PipHarsveld/projectTech/wiki/onderzoek)
 * [Version Control](https://github.com/PipHarsveld/projectTech/wiki/version-control)
 * [Text editor](https://github.com/PipHarsveld/projectTech/wiki/text-editor)
 * [Command Line](https://github.com/PipHarsveld/projectTech/wiki/command-line)
