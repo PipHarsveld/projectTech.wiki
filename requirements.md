@@ -1,4 +1,6 @@
 ## Requirements List
-* Inlog/aanmeldfunctie
+1. * Inlogfunctie 
+* Aanmeldfunctie
+
 * Cardswiping functionaliteit
 * 
