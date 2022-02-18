@@ -4,9 +4,10 @@
 * [Requirements](https://github.com/PipHarsveld/projectTech/wiki/requirements)
 * [Interface](https://github.com/PipHarsveld/projectTech/wiki/interface)
 * [Design & Styling](https://github.com/PipHarsveld/projectTech/wiki/design)
+* [Research progressive enhancement] (https://github.com/PipHarsveld/projectTech/wiki/progressive-enhancement)
 
 ## Configuration
-* [Onderzoek ReadMe & Open Source](https://github.com/PipHarsveld/projectTech/wiki/onderzoek)
+* [Research ReadMe & Open Source](https://github.com/PipHarsveld/projectTech/wiki/readme-&-opensource)
 * [Version Control](https://github.com/PipHarsveld/projectTech/wiki/version-control)
 * [Text editor](https://github.com/PipHarsveld/projectTech/wiki/text-editor)
 * [Command Line](https://github.com/PipHarsveld/projectTech/wiki/command-line)
