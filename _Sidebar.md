@@ -4,7 +4,7 @@
 * [Requirements](https://github.com/PipHarsveld/projectTech/wiki/requirements)
 * [Interface](https://github.com/PipHarsveld/projectTech/wiki/interface)
 * [Design & Styling](https://github.com/PipHarsveld/projectTech/wiki/design)
-* [Research progressive enhancement] (https://github.com/PipHarsveld/projectTech/wiki/progressive-enhancement)
+* [Progressive enhancement](https://github.com/PipHarsveld/projectTech/wiki/progressive-enhancement)
 
 ## Configuration
 * [Research ReadMe & Open Source](https://github.com/PipHarsveld/projectTech/wiki/readme-&-opensource)
