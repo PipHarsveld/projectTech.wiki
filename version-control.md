@@ -15,4 +15,24 @@ Ik ga de gitstrategie van Chris Beams gebruiken, waar de volgende zeven regels g
 1. Maak de body niet langer dan 72 tekens
 1. Gebruik de body om uit te leggen wat en waarom in plaats van hoe
 
-De meeste van deze regels wil ik gaan toepassen in het schrijven van mijn git commit berichten. Ik ben niet van plan om in de body's meer informatie te beschrijven, aangezien ik denk dat de aanpassingen die ik maak (zeker in het begin) goed samen te vatten zijn in alleen de onderwerpregel.
+## Hoe ga ik het aanpakken?
+De meeste van de regels van Chris Beams wil ik gaan toepassen in het schrijven van mijn git commit berichten. Ik ben niet van plan om in de body's meer informatie te beschrijven, aangezien ik denk dat de aanpassingen die ik maak (zeker in het begin) goed samen te vatten zijn in alleen de onderwerpregel.
+Ook wil ik gebruik gaan maken van gitmoji bij het schrijven van mijn commitmessages. Op een oogopslag kan je dan zien wat de verandering is die is doorgevoerd, en de onderwerpregel erachter dient dan als ondersteuning. Dit zijn de emoji's die ik gebruik en wat ze betekenen:
+
+:fire: Remove code or files.
+
+:bug: Fix a bug.
+
+:sparkles: Introduce new features.
+
+:memo: Add or update documentation.
+
+:lipstick: Add or update the UI and style files.
+
+:tada: Begin a project.
+
+:white_check_mark: Add, update, or pass tests.
+
+:rotating_light: Fix compiler / linter warnings.
+
+:construction: Work in progress.
