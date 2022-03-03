@@ -22,3 +22,13 @@
 * https://www.slant.co/options/184/~ejs-review
 * https://www.slant.co/versus/181/185/~handlebars-js_vs_pug-jade
 * https://www.npmjs.com/package/express-handlebars
+
+## Onderzoek/opdracht body-parser
+* https://www.npmjs.com/package/body-parser
+* https://www.w3schools.com/tags/att_button_type.asp
+* https://www.geeksforgeeks.org/body-parser-middleware-in-node-js/#:~:text=Body%2Dparser%20is%20the%20Node,to%20Install%20body%2Dparser%20module.
+* https://medium.com/@gohitvaranasi/how-to-use-body-parser-in-express-to-handle-different-post-requests-c58c29d45b46
+
+## Onderzoek multer
+* https://www.npmjs.com/package/multer#readme
+* https://code.tutsplus.com/tutorials/file-upload-with-multer-in-node--cms-32088
