@@ -36,3 +36,7 @@ Ook wil ik gebruik gaan maken van gitmoji bij het schrijven van mijn commitmessa
 :rotating_light: Fix compiler / linter warnings.
 
 :construction: Work in progress.
+
+:see_no_evil: Add or update a .gitignore file.
+
+:package: Add or update compiled files or packages.
