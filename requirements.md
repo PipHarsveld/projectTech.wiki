@@ -5,7 +5,7 @@
 1. De gebruiker moet filters in kunnen stellen om alleen voor hem interessante resultaten/restaurantjes te krijgen (_Filter functionaliteit_)
 1. De gebruiker moet restaurants naar links of naar rechts kunnen swipen om ze te verwijderen/te liken (_Cardswiping functionaliteit_)
 1. De gebruiker moet de favorieten/opgeslagen resultaten terug kunnen vinden (_Favorieten pagina_)
-1. De gebruiker moet de gevonden restaurants kunnen delen met anderen en ze zo uitnodigen om mee te gaan (_Delenfunctie)
+1. De gebruiker moet de gevonden restaurants kunnen delen met anderen en ze zo uitnodigen om mee te gaan (_Delenfunctie_)
 1. De gebruiker moet contact op kunnen nemen met het restaurant om eventuele vragen te stellen (_Chatfunctionaliteit_)
 1. De gebruiker moet een tafel kunnen reserveren bij een restaurant (_Functionaliteit om te reserveren_)
 
