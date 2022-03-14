@@ -1,1 +1,2 @@
-.
+## Concurrentieonderzoek
+Als je eenmaal een idee hebt voor een concept, is een logische volgende stap om concurrentieonderzoek, ofwel banchmarking, uit te voeren. Hierbij ga je op zoek naar apps of websites die precies hetzelfde concept hebben, of apps of websites die vergelijkbare functies hebben. Als je hier een paar voorbeelden van hebt gevonden kun je verder het onderzoek uitvoeren, wat je tot een hoop inspiratie voor je eigen project kan leiden. 
