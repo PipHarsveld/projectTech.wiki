@@ -5,6 +5,7 @@
 * [Interface](https://github.com/PipHarsveld/projectTech/wiki/interface)
 * [Design & Styling](https://github.com/PipHarsveld/projectTech/wiki/design)
 * [Progressive enhancement](https://github.com/PipHarsveld/projectTech/wiki/progressive-enhancement)
+* [Benchmarking](https://github.com/PipHarsveld/projectTech/wiki/benchmarking)
 
 ## Configuration
 * [Research ReadMe & Open Source](https://github.com/PipHarsveld/projectTech/wiki/readme-&-opensource)
