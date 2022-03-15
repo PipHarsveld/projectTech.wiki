@@ -51,3 +51,23 @@
 ## Verdieping in multer
 * [Multer npm package](https://www.npmjs.com/package/multer#readme)
 * [File Upload With Multer in Node.js and Express](https://code.tutsplus.com/tutorials/file-upload-with-multer-in-node--cms-32088)
+
+## Verdieping in Handlebars
+* [Render data from database using Handlebars template](https://stackoverflow.com/questions/69620137/render-data-from-database-using-handlebars-template)
+* [Display the contents of a database query with Node.js and Handlebars](https://stackoverflow.com/questions/49541074/display-the-contents-of-a-database-query-with-node-js-and-handlebars)
+* [Handlebars: Access has been denied to resolve the property "from" because it is not an "own property" of its parent](https://stackoverflow.com/questions/59690923/handlebars-access-has-been-denied-to-resolve-the-property-from-because-it-is)
+* [Iteration of arrays and objects in handlebars](https://stackoverflow.com/questions/43316395/iteration-of-arrays-and-objects-in-handlebars)
+* [Handlebars - Built-in Helpers](https://handlebarsjs.com/guide/builtin-helpers.html)
+
+
+## Verdieping in Mongoose
+* [Mongoose Crash Course - Beginner Through Advanced](https://www.youtube.com/watch?v=DZBGEVgL2eE)
+* [User Registration with Mongoose models](https://soufiane-oucherrou.medium.com/user-registration-with-mongoose-models-81f80d9933b0)
+* [Query Documents](https://docs.mongodb.com/manual/tutorial/query-documents/)
+* [Simple Queries](https://docs.jsonata.org/simple)
+* [Mongoose queries](https://mongoosejs.com/docs/queries.html)
+* [db.collection.find()](https://docs.mongodb.com/manual/reference/method/db.collection.find/)
+[Updating data to MongoDB using Mongoose](https://www.youtube.com/watch?v=5_pvYIbyZlU)
+* [How to Use findOneAndUpdate() in Mongoose](https://mongoosejs.com/docs/tutorials/findoneandupdate.html)
+* [Mongoose, update values in array of objects](https://stackoverflow.com/questions/15691224/mongoose-update-values-in-array-of-objects)
+* [Mongoose | findOne() Function](https://www.geeksforgeeks.org/mongoose-findone-function/)
