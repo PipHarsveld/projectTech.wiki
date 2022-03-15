@@ -2,6 +2,8 @@
 * [This Tinder-Inspired Food App Lets You Swipe Right on Recipes](https://people.com/food/tinder-food-tender-app-food-recipes/)
 * [Inevitably, the Tinder for Food Has Arrived](https://www.thrillist.com/eat/nation/tender-app-tinder-for-food-is-finally-here)
 * [Love Me Tender: The Tinder of Food Has Arrived](https://www.finedininglovers.com/article/love-me-tender-tinder-food-has-arrived)
+* [Restaurant Swipe](https://apps.apple.com/us/app/restaurant-swipe/id1577798500)
+* [Swipe to choose your yummies - Restaurant Swipe](https://appadvice.com/app/restaurant-swipe/1577798500)
 
 ## Afbeeldingen design en styling
 * [Chalkboard Style Wedding Sign](https://www.ebay.com/itm/Shabby-Chic-Pretty-Chalkboard-Style-Wedpics-App-Photo-Personalised-Wedding-Sign/181752050753?)
