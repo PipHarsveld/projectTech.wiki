@@ -10,6 +10,8 @@ Voor mijn eigen concurrentieonderzoek ga ik op zoek naar apps die een soortgelij
 ### Tender
 De Tender food-app is een idee van drie vrienden uit Boston die besloten om een ​​voedsel gerelateerde draai te maken op de populaire dating-app Tinder. Tender is vrijwel identiek aan tinder, behalve dat profielen van recepten zijn ipv gebruikers. Als een gebruiker naar rechts swiped, wordt het recept meteen opgeslagen in zijn of haar kookboek en kan het recept bekeken worden om het gerecht op een eventueel later moment te maken.
 
+<img width="700" alt="image" src="https://user-images.githubusercontent.com/54938035/158470006-fd8c1d97-ca25-46db-ad5a-696ecb8b6433.png">
+
 #### Voordelen:
 * Gebruiker kan account aanmaken en inloggen
 * Bij het liken van een recept wordt het opgeslagen in een favorieten lijstje
@@ -18,13 +20,30 @@ De Tender food-app is een idee van drie vrienden uit Boston die besloten om een 
 #### Nadelen:
 * De cards die de recepten van Tender tonen, vind ik erg beknopt. Je ziet alleen een afbeelding en naam van het gerecht. Ik als gebruiker zou ook willen weten of het gerecht bijvoorbeeld vegetarisch is, hoe lang het duurt om te bereiden etc. Hier laat Tender dus een belangrijke kans liggen.
 * Het menu is in de vorm van een hamburgermenu. Dit is wel ruimtebesparend, maar maakt het minder makkelijk om naar de favorieten recepten te navigeren.
-
-![image](https://user-images.githubusercontent.com/54938035/158204013-b48543b1-bd3f-4dcf-88e2-1022e4da48d0.png)
-https://people.com/food/tinder-food-tender-app-food-recipes/
-
-https://www.thrillist.com/eat/nation/tender-app-tinder-for-food-is-finally-here
-
-https://www.finedininglovers.com/article/love-me-tender-tinder-food-has-arrived
+* Er zijn veel artikelen te vinden die zeggen dat dit een hele goede app is en iedereen hem moet downloaden, maar hij is niet beschikbaar in zowel de Apple store als de Google playstore.
 
 
-#### Restaurant Swipe
+### Restaurant Swipe
+Wat ga jij vanavond eten? Laat Restaurant Swipe je helpen beslissen! Restaurant Swipe gebruikt je locatie om restaurants in de buurt te verzamelen en te tonen. Je swiped naar links of rechts op de restaurants en de restaurants die je een like geeft, worden opgeslagen in jouw persoonlijke lijstje. Aan dit lijstje zit een code gekoppeld, die je makkelijk met je vrienden kan delen, om zo elkaars favoriete restaurantjes te ontdekken!
+
+
+Restaurant Swipe           |  Home pagina              |Bij liken                  |  Gelikete restaurants     | Menu
+:-------------------------:|:-------------------------:|:-------------------------:|:-------------------------:|:-------------------------:
+![WhatsApp Image 2022-03-15 at 9 49 04 PM](https://user-images.githubusercontent.com/54938035/158470641-c3130a1c-9d06-4650-954f-e79a96d7eb14.jpeg) | ![WhatsApp Image 2022-03-15 at 9 49 05 PM](https://user-images.githubusercontent.com/54938035/158470640-3d4280a0-326a-41e5-90af-9afe212f8281.jpeg) | ![WhatsApp Image 2022-03-15 at 9 49 06 PM (1)](https://user-images.githubusercontent.com/54938035/158470870-8e11f774-b6cf-4471-b5b1-8417456f3c14.jpeg) | ![WhatsApp Image 2022-03-15 at 9 49 05 PM (1)](https://user-images.githubusercontent.com/54938035/158470875-dd37b9e1-c7b7-4cad-afa4-9c26fb14f811.jpeg) | ![WhatsApp Image 2022-03-15 at 9 49 06 PM](https://user-images.githubusercontent.com/54938035/158470872-0b054a14-45b7-45ab-bcad-637e641c8698.jpeg) | 
+
+#### Voordelen:
+* Gebruiker kan account aanmaken en inloggen
+* Bij het liken van een recept wordt het opgeslagen in een favorieten lijstje
+* De gebruiker kan filters instellen voor bijvoorbeeld dieetvoorkeuren, waardoor hij alleen recepten ziet waar hij mogelijk in geïnteresseerd is. 
+* De gebruiker kan zijn favorietenlijstje delen door een speciale code
+* Er is een "Start over" button, wat de gebruiker de mogelijkheid geeft om alle geswipte restaurants te resetten en opnieuw te beginnen met swipen
+
+#### Nadelen:
+* Het design van de app ziet er niet echt aantrekkelijk uit, waardoor de app er ook een beetje onbetrouwbaar uit ziet.
+* Er zitten een aantal domme fouten in de app, zo zijn er aan de bovenkant buttons waarmee je de restaurants een voorkeur kan meegeven ipv door te swipen, maar zodra je op "No thanks" drukt wordt het restaurant opgeslagen, en bij "Yummy!" wordt het recept verwijderd.
+* Je kan niet tussendoor naar je favorietenlijstje navigeren. Je moet of eerst alle restaurants wegswipen of op "finish" drukken
+
+
+
+
+
