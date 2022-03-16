@@ -8,7 +8,7 @@
 * [Progressive enhancement](https://github.com/PipHarsveld/projectTech/wiki/progressive-enhancement)
 
 ## Configuration
-* [Research ReadMe & Open Source](https://github.com/PipHarsveld/projectTech/wiki/readme-&-opensource)
+* [Research ReadMe & Open Source](https://github.com/PipHarsveld/projectTech/wiki/readme)
 * [Version Control](https://github.com/PipHarsveld/projectTech/wiki/version-control)
 * [Text editor](https://github.com/PipHarsveld/projectTech/wiki/text-editor)
 * [Command Line](https://github.com/PipHarsveld/projectTech/wiki/command-line)
