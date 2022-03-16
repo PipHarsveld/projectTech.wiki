@@ -6,7 +6,11 @@
 1. Als de gebruiker een restaurant heeft gevonden waar hij graag zou willen eten, wil hij meteen contact op kunnen nemen met het restaurant, zodat hij direct een reservering kan maken.
 
 ## Specifieke job stories voor mijn functionaliteit
+#### Mijn functionaliteit
+Ik heb ervoor gekozen om mij te gaan focussen op de functionaliteit waar de gebruiker de verschillende cards naar links of naar rechts kan swipen. 
+
+#### Job stories
 1. Als de gebruiker een restaurant leuk vindt en naar rechts swiped, wil hij die later terug kunnen vinden in een lijst met favorieten.
 1. Als de gebruiker een restaurant heeft gevonden waar hij graag zou willen eten, wil hij meteen contact op kunnen nemen met het restaurant, zodat hij direct een reservering kan maken.
-1. Wanneer de gebruiker een restaurant per ongeluk naar de verkeerde kant swiped, wil hij die actie ongedaan kunnen maken, zodat hij alleen de restaurants die hij echt leuk vindt in zijn favorietenlijst ziet staan.
 1. Als de gebruiker zich bedenkt en een restaurant die hij aan zijn favorieten heeft toegevoegd toch niet zo interessant meer vindt, wil hij die kunnen verwijderen, zodat de favorietenlijst echt alleen de beste restaurants voor hem bevatten.
+1. Als de gebruiker helemaal opnieuw wil beginnen met het swipen van de restaurants, wil hij dat er een button is die de voorkeuren reset, zodat dezelfde restaurants opnieuw getoond worden en de gebruiker nieuwe keuzes kan maken
