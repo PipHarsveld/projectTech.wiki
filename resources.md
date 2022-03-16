@@ -26,6 +26,8 @@
 * [matiassingers/awesome-readme](https://github.com/matiassingers/awesome-readme)
 
 ## Onderzoek version control
+* [How to Write a Git Commit Message](https://cbea.ms/git-commit/)
+* [Gitmoji](https://gitmoji.dev/)
 
 ## Onderzoek naar text editors
 * [Best Programming Editors? A Never Ending Battle With No Clear Winner](https://www.toptal.com/it/programming-editors-a-never-ending-battle-with-no-clear-winner)
