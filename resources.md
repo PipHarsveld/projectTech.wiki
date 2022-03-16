@@ -4,6 +4,9 @@
 * [Love Me Tender: The Tinder of Food Has Arrived](https://www.finedininglovers.com/article/love-me-tender-tinder-food-has-arrived)
 * [Restaurant Swipe](https://apps.apple.com/us/app/restaurant-swipe/id1577798500)
 * [Swipe to choose your yummies - Restaurant Swipe](https://appadvice.com/app/restaurant-swipe/1577798500)
+* [Tinder - app store](https://apps.apple.com/nl/app/tinder/id547702041)
+* [How Tinder makes you forgive its bad design](https://uxdesign.cc/how-tinder-makes-you-forgive-its-bad-design-3a0ecfe1246b)
+* [I redesigned Tinder. Here’s what I learned in the process.](https://www.freecodecamp.org/news/the-day-i-redesigned-tinder-3ee6445b9a06/)
 
 ## Afbeeldingen design en styling
 * [Chalkboard Style Wedding Sign](https://www.ebay.com/itm/Shabby-Chic-Pretty-Chalkboard-Style-Wedpics-App-Photo-Personalised-Wedding-Sign/181752050753?)
