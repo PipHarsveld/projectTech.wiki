@@ -43,7 +43,28 @@ Restaurant Swipe           |  Home pagina              |Bij liken               
 * Er zitten een aantal domme fouten in de app, zo zijn er aan de bovenkant buttons waarmee je de restaurants een voorkeur kan meegeven ipv door te swipen, maar zodra je op "No thanks" drukt wordt het restaurant opgeslagen, en bij "Yummy!" wordt het recept verwijderd.
 * Je kan niet tussendoor naar je favorietenlijstje navigeren. Je moet of eerst alle restaurants wegswipen of op "finish" drukken
 
+### Tinder
+Als er één app is die het hele swipen om te liken of disliken onder de knie heeft, dan is het wel de bekende datingapp Tinder. Het concept van Tinder is vrijwel identiek aan die van Tender en Restaurant Swipe, aangezien deze apps het principe van Tinder hebben gekopieerd. Tinder is namelijk de uitvinder van het dubbel-liken; twee mensen zijn alleen een match wanneer ze elkaar allebei leuk vinden. Geen stress. Geen afwijzing. Tik op de profielen die je leuk vindt en chat online met je matches - om vervolgens je telefoon weg te leggen en ze in het echt te ontmoeten, om samen iets nieuws te beginnen.
+
+![image](https://user-images.githubusercontent.com/54938035/158565318-f12b26c7-2bd8-4269-a93a-fe7507653cc7.png)
+
+#### Voordelen:
+* Gebruiker kan account aanmaken en inloggen
+* Er is een redo button, wat de gebruiker de mogelijkheid geeft om de laatste swipe ongedaan te maken. Handig als je per ongeluk een persoon de verkeerde kant op hebt geswiped.
+* Het is mogelijk om mensen te unmatchen via je chatoverzicht.
+* Het design van de app ziet er aantrekkelijk en modern uit.
+
+#### Nadelen:
+* De filters werken niet altijd even lekker. Zo kan de gebruiker een afstand of gewenste leeftijd instellen, maar laat de app ook resultaten zien die buiten de ingestelde filters van de gebruiker vallen.
+* Tinder is heel erg commercieel, de app zelf is gratis maar voor veel functies moet je een abonnement nemen.
+* De menubalk zit aan de bovenkant van je scherm. Dit is een vrij logische keuze, aangezien onderin al buttons zitten voor acties als het liken en disliken, maar dit maakt het wel lastiger voor de gebruiker om bijvoorbeeld te navigeren naar zijn matches en chats, terwijl dat in dit concept vrij belangrijke acties zijn.
 
 
+## Conclusie
+Ik heb drie verschillende matching apps onder de loop genomen. Ten eerste Tender, gespecialiseerd in et swipen op recepten, ten tweede Restaurant Swipe, die qua concept identiek is aan mijn concept, en tot slot Tinder, de expert en uitvinder op het gebied van een swipe/matching applicatie. Van deze drie apps heb ik voor- en nadelen gezocht, en heb ik nagedacht wat de do's en dont's zijn voor mijn eigen app.
 
+#### Do's:
+Ik heb ontdekt dat er sowieso een aantal basis functionaliteiten in een matching app moeten zitten, denk aan een inlog en aanmeldmogelijkheid en een functie op cards te swipen, waarbij de gelikte cards moeten worden opgeslagen op een aparte pagina. Verder heb ik ontdekt dat het handig is als de gebruikers filters in kan stellen, om zo het getoonde aanbod te personaliseren. Verder zou een undo- en start-over button de gebruikerservaring verbeteren en is het ook niet geheel onbelangrijk om cards ook weer uit je favorietenlijstje te kunnen verwijderen als je je bedacht hebt.
 
+#### Dont's:
+Uit dit concurrentieonderzoek is weer gebleken hoe belangrijk het is om een aantrekkelijke en mooie interface te bouwen. Zo kon het uiterlijk en de stijl van Tender er nog wel mee door, maakte Restaurant Swipe een paar cruciale fouten in het design en wint Tinder op dit gebied zeker de eerste prijs. Verder is het belangrijk om de app meerdere keren goed te testen, om zo veel domme fouten te kunnen voorkomen en de app een betrouwbare uitstraling te geven. Tot slot moet ik goed gaan nadenken over de plaatsing van mijn menu. Een menu in de vorm van een hamburgermenu is minder gebruiksvriendelijk, maar wel ruimtebesparend. Een menubalk bovenaan het scherm kost meer moeite voor de gebruiker om de buttons te bedienen en bij een menubalk onderin het scherm is dit probleem wel opgelost, maar krijg je weer extreem veel buttons dicht bij elkaar omdat je dan ook de like en dislike buttons onderin hebt. Dit is nog iets om even goed over na te denken dus.
