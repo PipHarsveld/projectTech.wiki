@@ -1,3 +1,4 @@
+# Job stories
 ## Algemene job stories voor de app
 1. Wanneer de gebruiker de app voor het eerst opent, wil hij een account aan kunnen maken, zodat hij later kan inloggen en zijn gelikte restaurants terug kan vinden.
 1. Wanneer de gebruiker op zoek is naar een restaurant, wil hij kunnen filteren op bepaalde voorkeuren, zodat hij alleen resultaten te zien krijgt waar hij mogelijk in geïnteresseerd is.
