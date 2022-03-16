@@ -16,3 +16,9 @@ De volgende onderdelen zijn een goede basis voor je ReadMe document:
 * Hoe het project gebruikt kan worden
 * Credits naar anderen die mee hebben geholpen aan het project
 * Een licentie
+
+## Voorbeelden van goede ReadMe's
+Door te kijken hoe anderen hun ReadMe documenten hebben opgezet, krijg je een beter beeld en inspiratie voor het schrijven van jouw eigen ReadMe. Je zou natuurlijk even een kijkje kunnen nemen bij het [ReadMe document van mijn project](https://github.com/PipHarsveld/projectTech#readme), maar om ook een beeld te krijgen van hoe grotere projecten dit aanpakken, raad ik je aan om bij de volgende repositories te kijken:
+* [ma-shamshiri/Pacman-Game](https://github.com/ma-shamshiri/Pacman-Game#readme)
+* [ryanoasis/nerd-fonts](https://github.com/ryanoasis/nerd-fonts#readme)
+* [igorantun/node-chat](https://github.com/IgorAntun/node-chat#readme)
