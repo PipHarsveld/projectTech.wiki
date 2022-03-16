@@ -9,7 +9,7 @@ Ik wil gebruik gaan maken van een DVCS, en dan in het specifiek Git(hub). Dit is
 
 
 ## Onderzoek Git commit berichten
-Ik heb de gitstrategie van Chris Beams onderzocht. Door dit onderzoek kwam ik erachter dat Chris Beams zeven hoofdregels heeft opgezet, om het schrijven van commit messages zo gestructureerd en overzichtelijk mogelijk te houden. De zeven regels van Chris Beams zijn:
+Ik heb de gitstrategie die geschreven is door [Chris Beams](https://cbea.ms/git-commit/) onderzocht. Door dit onderzoek kwam ik erachter dat Chris Beams zeven hoofdregels heeft opgezet, om het schrijven van commit messages zo gestructureerd en overzichtelijk mogelijk te houden. De zeven regels van Chris Beams zijn:
 1. Scheid het onderwerp van de body met een witregel
 1. Beperk de onderwerpregel tot 50 tekens
 1. Begin de onderwerpregel met een hoofdletter
