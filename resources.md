@@ -21,6 +21,9 @@
 ## Onderzoek naar ReadMe documenten
 * [How to Write a Good README File for Your GitHub Project](https://www.freecodecamp.org/news/how-to-write-a-good-readme-file/)
 * [Choose an open source license](https://choosealicense.com/)
+* [How to make the perfect Readme.md on GitHub](https://medium.com/swlh/how-to-make-the-perfect-readme-md-on-github-92ed5771c061)
+* [How to Write a Stunning Readme for Your Projects](https://javascript.plainenglish.io/how-to-write-a-stunning-readme-for-your-projects-2303bf6827b8)
+* [matiassingers/awesome-readme](https://github.com/matiassingers/awesome-readme)
 
 ## Onderzoek version control
 
