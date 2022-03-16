@@ -1,4 +1,4 @@
-## Requirements List
+# Requirements List
 1. De gebruiker moet een account kunnen aanmaken (_Aanmeldfunctie_)
 1. De gebruiker moet gegevens in kunnen vullen en zijn profiel kunnen opstellen (_Functionaliteit om profiel aan te maken/wijzigen_)
 1. De gebruiker moet kunnen inloggen met zijn bestaande account (_Inlogfunctie_)
