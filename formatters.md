@@ -1,5 +1,5 @@
 # Formatters
-## Wat is een formatter op?
+## Wat is een formatter?
 Code formatters zorgen ervoor dat de style van je code in je hele document gelijk is. Dit heeft meerdere voordelen, zo wordt de leesbaarheid van je document beter, verhoogt het de overdraagbaarheid en kost het je simpelweg minder tijd en moeite dan wanneer je alles zelf volgens bepaalde stijlregels gaat schrijven.
 
 ## Waar let een formatter op?
