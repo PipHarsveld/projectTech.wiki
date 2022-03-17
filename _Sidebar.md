@@ -13,6 +13,7 @@
 * [Text editor](https://github.com/PipHarsveld/projectTech/wiki/text-editor)
 * [Command Line](https://github.com/PipHarsveld/projectTech/wiki/command-line)
 * [Linters](https://github.com/PipHarsveld/projectTech/wiki/linters)
+* [Formatters](https://github.com/PipHarsveld/projectTech/wiki/formatters)
 * [Deployment](https://github.com/PipHarsveld/projectTech/wiki/deployment)
 
 ## Server-side
