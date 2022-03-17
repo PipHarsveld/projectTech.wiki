@@ -39,9 +39,18 @@
 * [Visual Studio Code Reviews](https://www.capterra.com/p/186634/Visual-Studio-Code/reviews/#:~:text=Cons%3A%20Many%20fragmented%20plugins%20(you,management%20is%20confusing%20and%20fragmented))
 
 ## Onderzoek linters
+* [JSHint](https://jshint.com/)
+* [JSLint](https://www.jslint.com/)
+* [ESLint](https://eslint.org/)
+* [JSLint - Reviews, Pros & Cons](https://stackshare.io/jslint)
+* [ESLint - Reviews, Pros & Cons](https://stackshare.io/eslint)
+* [What is a linter and why your team should use it?](https://sourcelevel.io/blog/what-is-a-linter-and-why-your-team-should-use-it)
+* [ESLint vs. JSHint: A Comparison and How to Choose](https://www.testim.io/blog/eslint-vs-jshint/)
 
 ## Onderzoek formatters
-
+* [Why You Should Use a Code Formatter](https://medium.com/@ryconoclast/why-you-should-use-a-code-formatter-4f02dd40db14)
+* [What is the benefit of a code formatter?](https://www.artemisconsultinginc.com/blog/What-Is-The-Benefit-Of-A-Code-Formatter)
+* [Prettier](https://prettier.io/)
 
 ## Onderzoek naar templating engins
 * [Pug](https://pugjs.org/api/getting-started.html)
