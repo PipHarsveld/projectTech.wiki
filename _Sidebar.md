@@ -12,7 +12,6 @@
 * [Version Control](https://github.com/PipHarsveld/projectTech/wiki/version-control)
 * [Text editor](https://github.com/PipHarsveld/projectTech/wiki/text-editor)
 * [Command Line](https://github.com/PipHarsveld/projectTech/wiki/command-line)
-* [Coding Standards](https://github.com/PipHarsveld/projectTech/wiki/coding-standards)
 * [Linters](https://github.com/PipHarsveld/projectTech/wiki/linters)
 * [Deployment](https://github.com/PipHarsveld/projectTech/wiki/deployment)
 
