@@ -38,6 +38,11 @@
 * [Sublime Text Reviews](https://www.capterra.com/p/179535/Sublime-Text/reviews/#:~:text=Cons%3A%20It's%20not%20suitable%20for,Switching%20to%20Sublime%20Text%3A%20Speed.&text=Overall%3A%20I%20absolutely%20love%20Sublime,editor%20I%20have%20ever%20used.)
 * [Visual Studio Code Reviews](https://www.capterra.com/p/186634/Visual-Studio-Code/reviews/#:~:text=Cons%3A%20Many%20fragmented%20plugins%20(you,management%20is%20confusing%20and%20fragmented))
 
+## Onderzoek naar command line
+* [What is the Command Line?](https://www.computerhope.com/jargon/c/commandi.htm)
+* [Why Knowing the Command Line Important?](https://www.thatcompany.com/why-is-knowing-the-command-line-important)
+* [10 Basic CLI Commands Every Junior Software Engineer Should Know](https://betterprogramming.pub/10-basic-cli-commands-every-junior-software-engineer-should-know-67e827e51f89)
+
 ## Onderzoek linters
 * [JSHint](https://jshint.com/)
 * [JSLint](https://www.jslint.com/)
