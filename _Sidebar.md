@@ -25,6 +25,4 @@
 * [Component](https://github.com/PipHarsveld/projectTech/wiki/component)
 
 ## Meta
-* [Feedback](https://github.com/PipHarsveld/projectTech/wiki/feedback)
-* [Progress](https://github.com/PipHarsveld/projectTech/wiki/progress)
 * [Resources](https://github.com/PipHarsveld/projectTech/wiki/resources)
