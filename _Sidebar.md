@@ -22,6 +22,7 @@
 ## Client-side
 * [JavaScript Concepts](https://github.com/PipHarsveld/projectTech/wiki/javaScript-concepts)
 * [Component](https://github.com/PipHarsveld/projectTech/wiki/component)
+* [Progressive enhancement](https://github.com/PipHarsveld/projectTech/wiki/progressive-enhancement)
 
 ## Meta
 * [Resources](https://github.com/PipHarsveld/projectTech/wiki/resources)
