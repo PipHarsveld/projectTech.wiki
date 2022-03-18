@@ -20,8 +20,8 @@
 * [Database Structure](https://github.com/PipHarsveld/projectTech/wiki/database-structure)
 
 ## Client-side
-* [JavaScript Concepts](https://github.com/PipHarsveld/projectTech/wiki/javaScript-concepts)
 * [Progressive enhancement](https://github.com/PipHarsveld/projectTech/wiki/progressive-enhancement)
+* [Component](https://github.com/PipHarsveld/projectTech/wiki/component)
 
 ## Meta
 * [Resources](https://github.com/PipHarsveld/projectTech/wiki/resources)
