@@ -16,8 +16,6 @@
 * [Restaurant Finder appdesign 2](https://nl.pinterest.com/pin/359373245263159343/)
 * [Food Finder appdesign](https://nl.pinterest.com/pin/55732114125089734/)
 
-## Onderzoek progressive enhancement
-
 ## Onderzoek naar ReadMe documenten
 * [How to Write a Good README File for Your GitHub Project](https://www.freecodecamp.org/news/how-to-write-a-good-readme-file/)
 * [Choose an open source license](https://choosealicense.com/)
